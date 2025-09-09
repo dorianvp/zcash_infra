@@ -1,0 +1,14 @@
+[package]
+name = "zcash-services"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-trait = { workspace = true }
+tempfile.workspace = true
+tokio = { workspace = true, features = ["macros", "rt-multi-thread", "time"] }
+
+zcash_protocol = { workspace = true }
+
+zcash-services-core = { path = "../zcash-services-core" }
+portpicker.workspace = true

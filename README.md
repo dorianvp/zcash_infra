@@ -2,7 +2,7 @@
 
 This repository is a cargo "workspace" that manages two sibling crates.
 
-# Crate: zingo-infra-services in ./services
+# Crate: zcash-services in ./services
 
  Manages download and placement of static resources, these include:
 
@@ -17,4 +17,4 @@ This repository is a cargo "workspace" that manages two sibling crates.
 
 # Crate: zingo-infra-testutils in ./testutils
 
-This is a crate that depends on zingo-infra-services, and leverages its public interfaces to provide test tooling, and a suite of integration tests built on those tools.
+This is a crate that depends on zcash-services, and leverages its public interfaces to provide test tooling, and a suite of integration tests built on those tools.

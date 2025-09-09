@@ -1,0 +1,11 @@
+[package]
+name = "zcash-services-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+async-trait = { workspace = true }
+thiserror.workspace = true
+tokio = { workspace = true }
+zcash_protocol.workspace = true

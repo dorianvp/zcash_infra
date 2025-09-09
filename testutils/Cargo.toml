@@ -9,7 +9,7 @@ github = { repository = "zingolabs/infrastructure/testutils" }
 
 [dependencies]
 # Local
-zingo-infra-services = { workspace = true }
+zcash-services = { workspace = true }
 # Zingo
 zingo-netutils = { workspace = true }
 tower_service = { workspace = true }
